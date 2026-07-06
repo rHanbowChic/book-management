@@ -1,0 +1,98 @@
+2026-06-12 10:43:50.442 [restartedMain] INFO f.ect.book.BookManagementApplication - Starting BookManagementApplication using Java 1.8.0_462 on rosaureum with PID 81473 (/home/ect/IdeaProjects/book-management/book-management-bootstrap/target/classes started by ect in /home/ect/IdeaProjects/book-management)
+2026-06-12 10:43:50.444 [restartedMain] INFO f.ect.book.BookManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 10:43:50.543 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-12 10:43:50.543 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-12 10:43:51.570 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-12 10:43:51.574 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-12 10:43:51.610 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
+2026-06-12 10:43:52.705 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8003 (http)
+2026-06-12 10:43:52.722 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8003"]
+2026-06-12 10:43:52.723 [restartedMain] INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-12 10:43:52.723 [restartedMain] INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-06-12 10:43:52.801 [restartedMain] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-06-12 10:43:52.802 [restartedMain] INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2258 ms
+2026-06-12 10:43:54.470 [restartedMain] WARN o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-06-12 10:43:54.975 [restartedMain] INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-06-12 10:43:55.012 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8003"]
+2026-06-12 10:43:55.049 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8003 (http) with context path '/api'
+2026-06-12 10:43:55.078 [restartedMain] INFO f.ect.book.BookManagementApplication - Started BookManagementApplication in 5.412 seconds (JVM running for 6.096)
+2026-06-12 11:19:06.580 [restartedMain] INFO f.ect.book.BookManagementApplication - Starting BookManagementApplication using Java 1.8.0_462 on rosaureum with PID 89349 (/home/ect/IdeaProjects/book-management/book-management-bootstrap/target/classes started by ect in /home/ect/IdeaProjects/book-management)
+2026-06-12 11:19:06.582 [restartedMain] INFO f.ect.book.BookManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 11:19:06.698 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-12 11:19:06.699 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-12 11:19:07.767 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-12 11:19:07.771 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-12 11:19:07.804 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+2026-06-12 11:19:08.963 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8003 (http)
+2026-06-12 11:19:08.986 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8003"]
+2026-06-12 11:19:08.987 [restartedMain] INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-12 11:19:08.988 [restartedMain] INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-06-12 11:19:09.071 [restartedMain] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-06-12 11:19:09.072 [restartedMain] INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2372 ms
+2026-06-12 11:19:10.669 [restartedMain] WARN o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-06-12 11:19:10.976 [restartedMain] INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-06-12 11:19:10.995 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8003"]
+2026-06-12 11:19:11.016 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8003 (http) with context path '/api'
+2026-06-12 11:19:11.035 [restartedMain] INFO f.ect.book.BookManagementApplication - Started BookManagementApplication in 5.258 seconds (JVM running for 5.973)
+2026-06-12 11:20:07.807 [http-nio-8003-exec-6] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-12 11:20:07.807 [http-nio-8003-exec-6] INFO o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-12 11:20:07.809 [http-nio-8003-exec-6] INFO o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-06-12 11:20:08.777 [http-nio-8003-exec-5] INFO o.s.api.AbstractOpenApiResource - Init duration for springdoc-openapi is: 538 ms
+2026-06-12 15:47:13.737 [restartedMain] INFO f.ect.book.BookManagementApplication - Starting BookManagementApplication using Java 1.8.0_462 on rosaureum with PID 116575 (/home/ect/IdeaProjects/book-management/book-management-bootstrap/target/classes started by ect in /home/ect/IdeaProjects/book-management)
+2026-06-12 15:47:13.739 [restartedMain] INFO f.ect.book.BookManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 15:47:13.810 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-12 15:47:13.811 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-12 15:47:14.765 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-12 15:47:14.770 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-12 15:47:14.801 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+2026-06-12 15:47:15.779 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8003 (http)
+2026-06-12 15:47:15.794 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8003"]
+2026-06-12 15:47:15.795 [restartedMain] INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-12 15:47:15.795 [restartedMain] INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-06-12 15:47:15.869 [restartedMain] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-06-12 15:47:15.869 [restartedMain] INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2057 ms
+2026-06-12 15:47:16.650 [restartedMain] WARN o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'bookBusinessController': Unsatisfied dependency expressed through field 'ticketService'; nested exception is org.springframework.beans.factory.NoSuchBeanDefinitionException: No qualifying bean of type 'fyi.ect.book.service.TicketService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}
+2026-06-12 15:47:16.686 [restartedMain] INFO o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-06-12 15:47:16.702 [restartedMain] INFO o.s.b.a.l.ConditionEvaluationReportLoggingListener - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-06-12 15:47:16.731 [restartedMain] ERRORo.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Field ticketService in fyi.ect.book.controller.BookBusinessController required a bean of type 'fyi.ect.book.service.TicketService' that could not be found.
+
+The injection point has the following annotations:
+	- @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'fyi.ect.book.service.TicketService' in your configuration.
+
+2026-06-12 15:47:58.045 [restartedMain] INFO f.ect.book.BookManagementApplication - Starting BookManagementApplication using Java 1.8.0_462 on rosaureum with PID 116845 (/home/ect/IdeaProjects/book-management/book-management-bootstrap/target/classes started by ect in /home/ect/IdeaProjects/book-management)
+2026-06-12 15:47:58.047 [restartedMain] INFO f.ect.book.BookManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 15:47:58.126 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-12 15:47:58.126 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-12 15:47:59.131 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-12 15:47:59.136 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-12 15:47:59.200 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
+2026-06-12 15:48:00.254 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8003 (http)
+2026-06-12 15:48:00.271 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8003"]
+2026-06-12 15:48:00.271 [restartedMain] INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-12 15:48:00.272 [restartedMain] INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-06-12 15:48:00.351 [restartedMain] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-06-12 15:48:00.351 [restartedMain] INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2224 ms
+2026-06-12 15:48:01.699 [restartedMain] WARN o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-06-12 15:48:01.986 [restartedMain] INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-06-12 15:48:02.003 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8003"]
+2026-06-12 15:48:02.023 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8003 (http) with context path '/api'
+2026-06-12 15:48:02.038 [restartedMain] INFO f.ect.book.BookManagementApplication - Started BookManagementApplication in 4.755 seconds (JVM running for 5.348)
+2026-06-12 15:49:09.825 [http-nio-8003-exec-1] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-12 15:49:09.825 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-12 15:49:09.828 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-06-12 15:49:10.838 [http-nio-8003-exec-4] INFO o.s.api.AbstractOpenApiResource - Init duration for springdoc-openapi is: 590 ms

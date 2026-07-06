@@ -1,0 +1,30 @@
+2026-06-22 10:24:38.034 [http-nio-8003-exec-4] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-06-22 10:24:41.901 [http-nio-8003-exec-6] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-06-22 10:37:41.759 [http-nio-8003-exec-9] ERRORf.e.c.e.GraceExceptionHandler - 【自定义业务异常】异常状态码: 1001; 异常信息: 用户不符合要求！
+2026-06-22 10:37:41.764 [http-nio-8003-exec-9] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [fyi.ect.common.exception.MyCustomException: 异常状态码: 1001; 异常信息: 用户不符合要求！]
+2026-06-22 10:37:45.599 [http-nio-8003-exec-2] ERRORf.e.c.e.GraceExceptionHandler - 【自定义业务异常】异常状态码: 1002; 异常信息: 该书籍余量不足或无法借阅！
+2026-06-22 10:37:45.604 [http-nio-8003-exec-2] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [fyi.ect.common.exception.MyCustomException: 异常状态码: 1002; 异常信息: 该书籍余量不足或无法借阅！]
+2026-06-22 11:02:42.479 [http-nio-8003-exec-8] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】null
+2026-06-22 11:02:42.480 [http-nio-8003-exec-8] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [java.lang.NumberFormatException]
+2026-06-22 11:43:11.220 [http-nio-8003-exec-8] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-06-22 11:43:13.550 [http-nio-8003-exec-3] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-06-22 11:43:31.657 [http-nio-8003-exec-5] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-06-22 11:47:48.970 [http-nio-8003-exec-5] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-06-22 11:48:19.724 [http-nio-8003-exec-4] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-06-22 11:57:13.938 [http-nio-8003-exec-2] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】null
+2026-06-22 11:57:13.940 [http-nio-8003-exec-2] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [java.lang.NumberFormatException]
+2026-06-22 15:39:27.887 [http-nio-8003-exec-7] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录： 
+2026-06-22 15:50:49.075 [http-nio-8003-exec-8] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-06-22 15:51:52.737 [http-nio-8003-exec-9] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-06-22 15:58:00.532 [http-nio-8003-exec-8] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-06-22 15:58:02.350 [http-nio-8003-exec-3] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-06-22 16:30:35.841 [http-nio-8003-exec-8] ERRORf.e.c.e.GraceExceptionHandler - 【自定义业务异常】异常状态码: 1002; 异常信息: 该书籍余量不足或无法借阅！
+2026-06-22 16:30:35.843 [http-nio-8003-exec-8] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [fyi.ect.common.exception.MyCustomException: 异常状态码: 1002; 异常信息: 该书籍余量不足或无法借阅！]
+2026-06-22 16:46:54.439 [http-nio-8003-exec-5] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-06-22 16:47:12.819 [http-nio-8003-exec-4] ERRORf.e.c.e.GraceExceptionHandler - 【自定义业务异常】异常状态码: 1102; 异常信息: 密码不符合安全性要求！
+2026-06-22 16:47:12.822 [http-nio-8003-exec-4] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [fyi.ect.common.exception.MyCustomException: 异常状态码: 1102; 异常信息: 密码不符合安全性要求！]
+2026-06-22 16:47:30.026 [http-nio-8003-exec-8] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：user001 12345678
+2026-06-22 16:47:38.932 [http-nio-8003-exec-3] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-06-22 16:47:52.456 [http-nio-8003-exec-9] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：user001 12345678
+2026-06-22 16:59:24.344 [http-nio-8003-exec-3] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-06-22 16:59:27.322 [http-nio-8003-exec-9] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678

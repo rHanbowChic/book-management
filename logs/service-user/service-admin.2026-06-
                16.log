@@ -1,0 +1,97 @@
+2026-06-16 09:48:43.247 [restartedMain] INFO f.ect.book.BookManagementApplication - Starting BookManagementApplication using Java 1.8.0_462 on rosaureum with PID 327761 (/home/ect/IdeaProjects/book-management/book-management-bootstrap/target/classes started by ect in /home/ect/IdeaProjects/book-management)
+2026-06-16 09:48:43.248 [restartedMain] INFO f.ect.book.BookManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-16 09:48:43.327 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-16 09:48:43.327 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-16 09:48:44.283 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-16 09:48:44.287 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-16 09:48:44.318 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+2026-06-16 09:48:45.339 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8003 (http)
+2026-06-16 09:48:45.355 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8003"]
+2026-06-16 09:48:45.356 [restartedMain] INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-16 09:48:45.356 [restartedMain] INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-06-16 09:48:45.437 [restartedMain] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-06-16 09:48:45.438 [restartedMain] INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2110 ms
+2026-06-16 09:48:47.162 [restartedMain] WARN o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-06-16 09:48:47.499 [restartedMain] INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-06-16 09:48:47.523 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8003"]
+2026-06-16 09:48:47.545 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8003 (http) with context path '/api'
+2026-06-16 09:48:47.567 [restartedMain] INFO f.ect.book.BookManagementApplication - Started BookManagementApplication in 5.089 seconds (JVM running for 5.715)
+2026-06-16 09:58:53.952 [restartedMain] INFO f.ect.book.BookManagementApplication - Starting BookManagementApplication using Java 1.8.0_462 on rosaureum with PID 330355 (/home/ect/IdeaProjects/book-management/book-management-bootstrap/target/classes started by ect in /home/ect/IdeaProjects/book-management)
+2026-06-16 09:58:53.954 [restartedMain] INFO f.ect.book.BookManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-16 09:58:54.064 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-16 09:58:54.064 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-16 09:58:55.025 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-16 09:58:55.029 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-16 09:58:55.059 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+2026-06-16 09:58:56.041 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8003 (http)
+2026-06-16 09:58:56.056 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8003"]
+2026-06-16 09:58:56.057 [restartedMain] INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-16 09:58:56.057 [restartedMain] INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-06-16 09:58:56.131 [restartedMain] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-06-16 09:58:56.132 [restartedMain] INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2067 ms
+2026-06-16 09:58:57.506 [restartedMain] WARN o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-06-16 09:58:57.795 [restartedMain] INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-06-16 09:58:57.811 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8003"]
+2026-06-16 09:58:57.831 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8003 (http) with context path '/api'
+2026-06-16 09:58:57.845 [restartedMain] INFO f.ect.book.BookManagementApplication - Started BookManagementApplication in 4.671 seconds (JVM running for 5.259)
+2026-06-16 10:07:26.501 [http-nio-8003-exec-1] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-16 10:07:26.501 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-16 10:07:26.504 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-06-16 10:07:44.754 [http-nio-8003-exec-2] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345
+2026-06-16 10:07:44.792 [http-nio-8003-exec-2] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Starting...
+2026-06-16 10:07:45.259 [http-nio-8003-exec-2] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Start completed.
+2026-06-16 10:07:49.983 [http-nio-8003-exec-4] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 1234566
+2026-06-16 10:07:52.181 [http-nio-8003-exec-6] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 1234566
+2026-06-16 10:07:54.412 [http-nio-8003-exec-5] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-06-16 10:08:27.022 [http-nio-8003-exec-2] ERRORf.e.c.e.GraceExceptionHandler - 【自定义业务异常】异常状态码: 519; 异常信息: 保存用户失败！
+2026-06-16 10:08:27.028 [http-nio-8003-exec-2] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [fyi.ect.common.exception.MyCustomException: 异常状态码: 519; 异常信息: 保存用户失败！]
+2026-06-16 10:08:39.785 [http-nio-8003-exec-5] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】org.springframework.validation.BeanPropertyBindingResult: 1 errors
+Field error in object 'user' on field 'userType': rejected value [ADMI]; codes [typeMismatch.user.userType,typeMismatch.userType,typeMismatch.fyi.ect.common.login.UserTypeEnum,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [user.userType,userType]; arguments []; default message [userType]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'fyi.ect.common.login.UserTypeEnum' for property 'userType'; nested exception is org.springframework.core.convert.ConversionFailedException: Failed to convert from type [java.lang.String] to type [@io.swagger.v3.oas.annotations.media.Schema fyi.ect.common.login.UserTypeEnum] for value 'ADMI'; nested exception is java.lang.IllegalArgumentException: No enum constant fyi.ect.common.login.UserTypeEnum.ADMI]
+2026-06-16 10:08:39.788 [http-nio-8003-exec-5] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.validation.BindException: org.springframework.validation.BeanPropertyBindingResult: 1 errors<EOL>Field error in object 'user' on field 'userType': rejected value [ADMI]; codes [typeMismatch.user.userType,typeMismatch.userType,typeMismatch.fyi.ect.common.login.UserTypeEnum,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [user.userType,userType]; arguments []; default message [userType]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'fyi.ect.common.login.UserTypeEnum' for property 'userType'; nested exception is org.springframework.core.convert.ConversionFailedException: Failed to convert from type [java.lang.String] to type [@io.swagger.v3.oas.annotations.media.Schema fyi.ect.common.login.UserTypeEnum] for value 'ADMI'; nested exception is java.lang.IllegalArgumentException: No enum constant fyi.ect.common.login.UserTypeEnum.ADMI]]
+2026-06-16 10:09:21.198 [http-nio-8003-exec-8] ERRORf.e.c.e.GraceExceptionHandler - 【自定义业务异常】异常状态码: 1102; 异常信息: 密码不符合安全性要求！
+2026-06-16 10:09:21.201 [http-nio-8003-exec-8] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [fyi.ect.common.exception.MyCustomException: 异常状态码: 1102; 异常信息: 密码不符合安全性要求！]
+2026-06-16 10:25:43.674 [SpringApplicationShutdownHook] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Shutdown initiated...
+2026-06-16 10:25:43.684 [SpringApplicationShutdownHook] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Shutdown completed.
+2026-06-16 10:25:48.579 [restartedMain] INFO f.ect.book.BookManagementApplication - Starting BookManagementApplication using Java 1.8.0_462 on rosaureum with PID 336408 (/home/ect/IdeaProjects/book-management/book-management-bootstrap/target/classes started by ect in /home/ect/IdeaProjects/book-management)
+2026-06-16 10:25:48.580 [restartedMain] INFO f.ect.book.BookManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-16 10:25:48.681 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-16 10:25:48.682 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-16 10:25:49.709 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-16 10:25:49.713 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-16 10:25:49.745 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+2026-06-16 10:25:50.860 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8003 (http)
+2026-06-16 10:25:50.876 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8003"]
+2026-06-16 10:25:50.877 [restartedMain] INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-16 10:25:50.877 [restartedMain] INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-06-16 10:25:50.958 [restartedMain] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-06-16 10:25:50.959 [restartedMain] INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2277 ms
+2026-06-16 10:25:52.735 [restartedMain] WARN o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-06-16 10:25:53.189 [restartedMain] INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-06-16 10:25:53.210 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8003"]
+2026-06-16 10:25:53.231 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8003 (http) with context path '/api'
+2026-06-16 10:25:53.248 [restartedMain] INFO f.ect.book.BookManagementApplication - Started BookManagementApplication in 5.46 seconds (JVM running for 6.075)
+2026-06-16 10:26:30.470 [http-nio-8003-exec-1] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-16 10:26:30.470 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-16 10:26:30.472 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-06-16 10:26:44.005 [http-nio-8003-exec-7] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-06-16 10:26:44.041 [http-nio-8003-exec-7] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Starting...
+2026-06-16 10:26:44.503 [http-nio-8003-exec-7] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Start completed.
+2026-06-16 10:27:08.625 [http-nio-8003-exec-9] ERRORf.e.c.e.GraceExceptionHandler - 【自定义业务异常】异常状态码: 519; 异常信息: 保存用户失败！
+2026-06-16 10:27:08.632 [http-nio-8003-exec-9] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [fyi.ect.common.exception.MyCustomException: 异常状态码: 519; 异常信息: 保存用户失败！]
+2026-06-16 10:27:14.742 [http-nio-8003-exec-10] ERRORf.e.c.e.GraceExceptionHandler - 【自定义业务异常】异常状态码: 519; 异常信息: 保存用户失败！
+2026-06-16 10:27:14.747 [http-nio-8003-exec-10] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [fyi.ect.common.exception.MyCustomException: 异常状态码: 519; 异常信息: 保存用户失败！]
+2026-06-16 10:27:20.935 [http-nio-8003-exec-1] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】org.springframework.validation.BeanPropertyBindingResult: 1 errors
+Field error in object 'user' on field 'userType': rejected value [STUDE]; codes [typeMismatch.user.userType,typeMismatch.userType,typeMismatch.fyi.ect.common.login.UserTypeEnum,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [user.userType,userType]; arguments []; default message [userType]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'fyi.ect.common.login.UserTypeEnum' for property 'userType'; nested exception is org.springframework.core.convert.ConversionFailedException: Failed to convert from type [java.lang.String] to type [@io.swagger.v3.oas.annotations.media.Schema fyi.ect.common.login.UserTypeEnum] for value 'STUDE'; nested exception is java.lang.IllegalArgumentException: No enum constant fyi.ect.common.login.UserTypeEnum.STUDE]
+2026-06-16 10:27:20.937 [http-nio-8003-exec-1] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.validation.BindException: org.springframework.validation.BeanPropertyBindingResult: 1 errors<EOL>Field error in object 'user' on field 'userType': rejected value [STUDE]; codes [typeMismatch.user.userType,typeMismatch.userType,typeMismatch.fyi.ect.common.login.UserTypeEnum,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [user.userType,userType]; arguments []; default message [userType]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'fyi.ect.common.login.UserTypeEnum' for property 'userType'; nested exception is org.springframework.core.convert.ConversionFailedException: Failed to convert from type [java.lang.String] to type [@io.swagger.v3.oas.annotations.media.Schema fyi.ect.common.login.UserTypeEnum] for value 'STUDE'; nested exception is java.lang.IllegalArgumentException: No enum constant fyi.ect.common.login.UserTypeEnum.STUDE]]
+2026-06-16 10:27:42.842 [http-nio-8003-exec-2] ERRORf.e.c.e.GraceExceptionHandler - 【自定义业务异常】异常状态码: 519; 异常信息: 保存用户失败！
+2026-06-16 10:27:42.846 [http-nio-8003-exec-2] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [fyi.ect.common.exception.MyCustomException: 异常状态码: 519; 异常信息: 保存用户失败！]
+2026-06-16 10:27:49.253 [http-nio-8003-exec-3] ERRORf.e.c.e.GraceExceptionHandler - 【自定义业务异常】异常状态码: 519; 异常信息: 保存用户失败！
+2026-06-16 10:27:49.256 [http-nio-8003-exec-3] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [fyi.ect.common.exception.MyCustomException: 异常状态码: 519; 异常信息: 保存用户失败！]
+2026-06-16 10:55:12.226 [http-nio-8003-exec-4] ERRORf.e.c.e.GraceExceptionHandler - 【自定义业务异常】异常状态码: 1102; 异常信息: 密码不符合安全性要求！
+2026-06-16 10:55:12.228 [http-nio-8003-exec-4] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [fyi.ect.common.exception.MyCustomException: 异常状态码: 1102; 异常信息: 密码不符合安全性要求！]
+2026-06-16 10:55:25.043 [http-nio-8003-exec-1] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-06-16 10:55:27.279 [http-nio-8003-exec-2] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-06-16 12:07:35.801 [http-nio-8003-exec-8] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-06-16 12:07:39.260 [http-nio-8003-exec-9] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-06-16 16:59:57.394 [http-nio-8003-exec-9] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 1234578
+2026-06-16 17:00:03.957 [http-nio-8003-exec-10] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678

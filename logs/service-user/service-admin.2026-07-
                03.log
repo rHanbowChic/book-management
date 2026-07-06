@@ -1,0 +1,149 @@
+2026-07-03 09:32:19.164 [restartedMain] INFO f.ect.book.BookManagementApplication - Starting BookManagementApplication using Java 1.8.0_462 on rosaureum with PID 706192 (/home/ect/IdeaProjects/book-management/book-management-bootstrap/target/classes started by ect in /home/ect/IdeaProjects/book-management)
+2026-07-03 09:32:19.165 [restartedMain] INFO f.ect.book.BookManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-03 09:32:19.228 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-03 09:32:19.228 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-03 09:32:20.116 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-07-03 09:32:20.119 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-07-03 09:32:20.144 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 7 ms. Found 0 Redis repository interfaces.
+2026-07-03 09:32:20.940 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8003 (http)
+2026-07-03 09:32:20.951 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8003"]
+2026-07-03 09:32:20.952 [restartedMain] INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-03 09:32:20.952 [restartedMain] INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-07-03 09:32:21.020 [restartedMain] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-07-03 09:32:21.020 [restartedMain] INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1791 ms
+2026-07-03 09:32:22.102 [restartedMain] WARN o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-07-03 09:32:22.319 [restartedMain] INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-07-03 09:32:22.334 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8003"]
+2026-07-03 09:32:22.350 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8003 (http) with context path '/api'
+2026-07-03 09:32:22.362 [restartedMain] INFO f.ect.book.BookManagementApplication - Started BookManagementApplication in 3.805 seconds (JVM running for 4.368)
+2026-07-03 09:32:31.693 [http-nio-8003-exec-1] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-03 09:32:31.693 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-07-03 09:32:31.695 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-07-03 09:32:38.528 [http-nio-8003-exec-3] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-07-03 09:32:38.567 [http-nio-8003-exec-3] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Starting...
+2026-07-03 09:32:39.004 [http-nio-8003-exec-3] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Start completed.
+2026-07-03 09:32:42.057 [http-nio-8003-exec-8] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-07-03 09:36:47.264 [http-nio-8003-exec-1] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Required request parameter 'tid' for method parameter type int is not present
+2026-07-03 09:36:47.266 [http-nio-8003-exec-1] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'tid' for method parameter type int is not present]
+2026-07-03 09:43:51.015 [http-nio-8003-exec-1] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Required request parameter 'tid' for method parameter type int is not present
+2026-07-03 09:43:51.016 [http-nio-8003-exec-1] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'tid' for method parameter type int is not present]
+2026-07-03 09:47:24.603 [http-nio-8003-exec-4] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Required request parameter 'tid' for method parameter type int is not present
+2026-07-03 09:47:24.605 [http-nio-8003-exec-4] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'tid' for method parameter type int is not present]
+2026-07-03 09:47:35.355 [http-nio-8003-exec-10] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Required request parameter 'tid' for method parameter type int is not present
+2026-07-03 09:47:35.358 [http-nio-8003-exec-10] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'tid' for method parameter type int is not present]
+2026-07-03 09:49:44.068 [http-nio-8003-exec-2] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Required request parameter 'tid' for method parameter type int is not present
+2026-07-03 09:49:44.070 [http-nio-8003-exec-2] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'tid' for method parameter type int is not present]
+2026-07-03 09:52:27.092 [http-nio-8003-exec-4] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Required request parameter 'tid' for method parameter type int is not present
+2026-07-03 09:52:27.094 [http-nio-8003-exec-4] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'tid' for method parameter type int is not present]
+2026-07-03 09:52:39.120 [http-nio-8003-exec-10] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Required request parameter 'tid' for method parameter type int is not present
+2026-07-03 09:52:39.121 [http-nio-8003-exec-10] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'tid' for method parameter type int is not present]
+2026-07-03 10:16:58.670 [http-nio-8003-exec-2] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-07-03 10:17:01.291 [http-nio-8003-exec-5] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-07-03 10:17:58.965 [http-nio-8003-exec-2] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: ""
+2026-07-03 10:17:58.966 [http-nio-8003-exec-2] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: ""]
+2026-07-03 10:18:25.585 [http-nio-8003-exec-3] ERRORf.e.c.e.GraceExceptionHandler - 【自定义业务异常】异常状态码: 1001; 异常信息: 用户不符合要求！
+2026-07-03 10:18:25.592 [http-nio-8003-exec-3] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [fyi.ect.common.exception.MyCustomException: 异常状态码: 1001; 异常信息: 用户不符合要求！]
+2026-07-03 10:18:31.647 [http-nio-8003-exec-8] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: ""
+2026-07-03 10:18:31.681 [http-nio-8003-exec-8] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: ""]
+2026-07-03 10:21:42.088 [http-nio-8003-exec-4] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: ""
+2026-07-03 10:21:42.090 [http-nio-8003-exec-4] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: ""]
+2026-07-03 10:21:50.160 [http-nio-8003-exec-5] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: ""
+2026-07-03 10:21:50.162 [http-nio-8003-exec-5] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: ""]
+2026-07-03 10:22:21.832 [http-nio-8003-exec-3] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: ""
+2026-07-03 10:22:21.834 [http-nio-8003-exec-3] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: ""]
+2026-07-03 10:22:51.548 [http-nio-8003-exec-8] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: ""
+2026-07-03 10:22:51.549 [http-nio-8003-exec-8] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: ""]
+2026-07-03 10:24:52.631 [http-nio-8003-exec-1] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: ""
+2026-07-03 10:24:52.632 [http-nio-8003-exec-1] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: ""]
+2026-07-03 10:24:55.265 [http-nio-8003-exec-7] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: ""
+2026-07-03 10:24:55.266 [http-nio-8003-exec-7] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: ""]
+2026-07-03 10:24:55.825 [http-nio-8003-exec-10] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: ""
+2026-07-03 10:24:55.825 [http-nio-8003-exec-10] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: ""]
+2026-07-03 10:25:14.340 [http-nio-8003-exec-10] ERRORf.e.c.e.GraceExceptionHandler - 【自定义业务异常】异常状态码: 1001; 异常信息: 用户不符合要求！
+2026-07-03 10:25:14.342 [http-nio-8003-exec-10] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [fyi.ect.common.exception.MyCustomException: 异常状态码: 1001; 异常信息: 用户不符合要求！]
+2026-07-03 10:25:20.671 [http-nio-8003-exec-6] ERRORf.e.c.e.GraceExceptionHandler - 【自定义业务异常】异常状态码: 1001; 异常信息: 用户不符合要求！
+2026-07-03 10:25:20.673 [http-nio-8003-exec-6] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [fyi.ect.common.exception.MyCustomException: 异常状态码: 1001; 异常信息: 用户不符合要求！]
+2026-07-03 10:25:39.863 [http-nio-8003-exec-4] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: ""
+2026-07-03 10:25:39.864 [http-nio-8003-exec-4] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: ""]
+2026-07-03 10:25:51.508 [http-nio-8003-exec-2] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: ""
+2026-07-03 10:25:51.509 [http-nio-8003-exec-2] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'int'; nested exception is java.lang.NumberFormatException: For input string: ""]
+2026-07-03 11:21:37.257 [http-nio-8003-exec-6] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-07-03 11:22:00.303 [http-nio-8003-exec-7] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-07-03 11:32:06.380 [http-nio-8003-exec-10] ERRORf.e.c.e.GraceExceptionHandler - 【自定义业务异常】异常状态码: 1001; 异常信息: 用户不符合要求！
+2026-07-03 11:32:06.381 [http-nio-8003-exec-10] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [fyi.ect.common.exception.MyCustomException: 异常状态码: 1001; 异常信息: 用户不符合要求！]
+2026-07-03 11:38:20.031 [http-nio-8003-exec-2] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-07-03 11:38:26.516 [http-nio-8003-exec-5] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-07-03 11:39:52.944 [http-nio-8003-exec-6] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-07-03 11:41:48.499 [http-nio-8003-exec-7] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：student003 12345678
+2026-07-03 11:42:51.333 [http-nio-8003-exec-9] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-07-03 11:42:52.792 [http-nio-8003-exec-4] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-07-03 12:08:18.598 [SpringApplicationShutdownHook] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Shutdown initiated...
+2026-07-03 12:08:18.604 [SpringApplicationShutdownHook] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Shutdown completed.
+2026-07-03 12:08:24.245 [restartedMain] INFO f.ect.book.BookManagementApplication - Starting BookManagementApplication using Java 1.8.0_462 on rosaureum with PID 810983 (/home/ect/IdeaProjects/book-management/book-management-bootstrap/target/classes started by ect in /home/ect/IdeaProjects/book-management)
+2026-07-03 12:08:24.247 [restartedMain] INFO f.ect.book.BookManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-03 12:08:24.305 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-03 12:08:24.305 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-03 12:08:25.033 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-07-03 12:08:25.036 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-07-03 12:08:25.058 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 7 ms. Found 0 Redis repository interfaces.
+2026-07-03 12:08:25.796 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8003 (http)
+2026-07-03 12:08:25.807 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8003"]
+2026-07-03 12:08:25.808 [restartedMain] INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-03 12:08:25.808 [restartedMain] INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-07-03 12:08:25.864 [restartedMain] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-07-03 12:08:25.864 [restartedMain] INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1559 ms
+2026-07-03 12:08:26.931 [restartedMain] WARN o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-07-03 12:08:27.148 [restartedMain] INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-07-03 12:08:27.161 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8003"]
+2026-07-03 12:08:27.176 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8003 (http) with context path '/api'
+2026-07-03 12:08:27.187 [restartedMain] INFO f.ect.book.BookManagementApplication - Started BookManagementApplication in 3.488 seconds (JVM running for 3.926)
+2026-07-03 12:08:28.589 [http-nio-8003-exec-1] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-03 12:08:28.589 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-07-03 12:08:28.591 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-07-03 12:08:35.533 [http-nio-8003-exec-2] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-07-03 12:08:35.572 [http-nio-8003-exec-2] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Starting...
+2026-07-03 12:08:35.928 [http-nio-8003-exec-2] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Start completed.
+2026-07-03 12:08:49.133 [http-nio-8003-exec-9] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：user001 12345678
+2026-07-03 12:09:00.595 [http-nio-8003-exec-9] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-07-03 14:14:04.139 [http-nio-8003-exec-4] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：user002 12345678
+2026-07-03 14:14:04.146 [http-nio-8003-exec-4] WARN o.s.s.c.bcrypt.BCryptPasswordEncoder - Empty encoded password
+2026-07-03 14:14:11.099 [http-nio-8003-exec-5] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-07-03 14:14:45.486 [http-nio-8003-exec-4] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：user001 12345678
+2026-07-03 14:15:42.073 [SpringApplicationShutdownHook] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Shutdown initiated...
+2026-07-03 14:15:42.079 [SpringApplicationShutdownHook] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Shutdown completed.
+2026-07-03 14:15:47.815 [restartedMain] INFO f.ect.book.BookManagementApplication - Starting BookManagementApplication using Java 1.8.0_462 on rosaureum with PID 838880 (/home/ect/IdeaProjects/book-management/book-management-bootstrap/target/classes started by ect in /home/ect/IdeaProjects/book-management)
+2026-07-03 14:15:47.817 [restartedMain] INFO f.ect.book.BookManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-03 14:15:47.910 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-03 14:15:47.911 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-03 14:15:48.975 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-07-03 14:15:48.979 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-07-03 14:15:49.015 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+2026-07-03 14:15:50.070 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8003 (http)
+2026-07-03 14:15:50.087 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8003"]
+2026-07-03 14:15:50.087 [restartedMain] INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-03 14:15:50.088 [restartedMain] INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-07-03 14:15:50.168 [restartedMain] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-07-03 14:15:50.169 [restartedMain] INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2256 ms
+2026-07-03 14:15:51.703 [restartedMain] WARN o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-07-03 14:15:52.220 [restartedMain] INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-07-03 14:15:52.256 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8003"]
+2026-07-03 14:15:52.291 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8003 (http) with context path '/api'
+2026-07-03 14:15:52.320 [restartedMain] INFO f.ect.book.BookManagementApplication - Started BookManagementApplication in 5.291 seconds (JVM running for 5.902)
+2026-07-03 14:16:00.122 [http-nio-8003-exec-1] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-03 14:16:00.122 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-07-03 14:16:00.123 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-07-03 14:16:04.023 [http-nio-8003-exec-4] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】null
+2026-07-03 14:16:04.029 [http-nio-8003-exec-4] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [java.lang.NullPointerException]
+2026-07-03 14:16:14.886 [http-nio-8003-exec-8] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：student001 12345678
+2026-07-03 14:16:14.930 [http-nio-8003-exec-8] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Starting...
+2026-07-03 14:16:15.384 [http-nio-8003-exec-8] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Start completed.
+2026-07-03 14:16:22.066 [http-nio-8003-exec-9] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：user001 12345678
+2026-07-03 14:16:44.727 [http-nio-8003-exec-10] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：AADMIN 12345678
+2026-07-03 14:16:47.388 [http-nio-8003-exec-1] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-07-03 14:17:34.173 [http-nio-8003-exec-7] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：user002 12345678
+2026-07-03 14:17:34.177 [http-nio-8003-exec-7] WARN o.s.s.c.bcrypt.BCryptPasswordEncoder - Empty encoded password
+2026-07-03 14:17:40.226 [http-nio-8003-exec-8] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：user002 12345678
+2026-07-03 14:17:40.230 [http-nio-8003-exec-8] WARN o.s.s.c.bcrypt.BCryptPasswordEncoder - Empty encoded password
+2026-07-03 14:17:49.574 [http-nio-8003-exec-9] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-07-03 14:18:04.307 [http-nio-8003-exec-8] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：user002 12345678
+2026-07-03 14:18:40.162 [http-nio-8003-exec-2] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678

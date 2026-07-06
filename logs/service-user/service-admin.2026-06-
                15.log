@@ -1,0 +1,108 @@
+2026-06-15 20:29:00.475 [restartedMain] INFO f.ect.book.BookManagementApplication - Starting BookManagementApplication using Java 1.8.0_462 on rosaureum with PID 279096 (/home/ect/IdeaProjects/book-management/book-management-bootstrap/target/classes started by ect in /home/ect/IdeaProjects/book-management)
+2026-06-15 20:29:00.477 [restartedMain] INFO f.ect.book.BookManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-15 20:29:00.578 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-15 20:29:00.578 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-15 20:29:01.724 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-15 20:29:01.729 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-15 20:29:01.768 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+2026-06-15 20:29:02.914 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8003 (http)
+2026-06-15 20:29:02.933 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8003"]
+2026-06-15 20:29:02.935 [restartedMain] INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-15 20:29:02.935 [restartedMain] INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-06-15 20:29:03.021 [restartedMain] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-06-15 20:29:03.021 [restartedMain] INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2442 ms
+2026-06-15 20:29:04.829 [restartedMain] WARN o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-06-15 20:29:05.368 [restartedMain] INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-06-15 20:29:05.403 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8003"]
+2026-06-15 20:29:05.448 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8003 (http) with context path '/api'
+2026-06-15 20:29:05.476 [restartedMain] INFO f.ect.book.BookManagementApplication - Started BookManagementApplication in 5.884 seconds (JVM running for 6.83)
+2026-06-15 20:37:36.746 [http-nio-8003-exec-1] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-15 20:37:36.746 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-15 20:37:36.747 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-15 20:40:38.539 [http-nio-8003-exec-8] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录： 
+2026-06-15 20:40:44.294 [http-nio-8003-exec-9] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录： 
+2026-06-15 20:40:51.837 [http-nio-8003-exec-10] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录： 
+2026-06-15 20:40:59.758 [http-nio-8003-exec-1] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录： 
+2026-06-15 20:41:22.584 [http-nio-8003-exec-2] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录： 
+2026-06-15 20:42:01.478 [http-nio-8003-exec-3] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录： 
+2026-06-15 20:42:17.087 [http-nio-8003-exec-4] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录： 
+2026-06-15 20:42:48.047 [http-nio-8003-exec-5] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录： 
+2026-06-15 20:57:48.833 [restartedMain] INFO f.ect.book.BookManagementApplication - Starting BookManagementApplication using Java 1.8.0_462 on rosaureum with PID 284609 (/home/ect/IdeaProjects/book-management/book-management-bootstrap/target/classes started by ect in /home/ect/IdeaProjects/book-management)
+2026-06-15 20:57:48.835 [restartedMain] INFO f.ect.book.BookManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-15 20:57:48.937 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-15 20:57:48.937 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-15 20:57:50.143 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-15 20:57:50.148 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-15 20:57:50.184 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+2026-06-15 20:57:51.447 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8003 (http)
+2026-06-15 20:57:51.474 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8003"]
+2026-06-15 20:57:51.476 [restartedMain] INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-15 20:57:51.476 [restartedMain] INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-06-15 20:57:51.580 [restartedMain] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-06-15 20:57:51.581 [restartedMain] INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2643 ms
+2026-06-15 20:57:53.431 [restartedMain] WARN o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-06-15 20:57:53.767 [restartedMain] INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-06-15 20:57:53.787 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8003"]
+2026-06-15 20:57:53.808 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8003 (http) with context path '/api'
+2026-06-15 20:57:53.827 [restartedMain] INFO f.ect.book.BookManagementApplication - Started BookManagementApplication in 5.89 seconds (JVM running for 6.773)
+2026-06-15 21:00:43.943 [http-nio-8003-exec-1] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-15 21:00:43.943 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-15 21:00:43.945 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-06-15 21:00:44.006 [http-nio-8003-exec-1] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录： 
+2026-06-15 21:00:49.952 [http-nio-8003-exec-2] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录： 
+2026-06-15 21:00:54.003 [http-nio-8003-exec-4] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录： 
+2026-06-15 21:01:03.785 [http-nio-8003-exec-6] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录： 
+2026-06-15 21:01:19.101 [http-nio-8003-exec-8] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录： 
+2026-06-15 21:02:18.871 [http-nio-8003-exec-9] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录： 
+2026-06-15 21:05:28.794 [http-nio-8003-exec-1] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录： 
+2026-06-15 21:05:33.665 [http-nio-8003-exec-2] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录： 
+2026-06-15 21:05:40.500 [http-nio-8003-exec-3] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录： 
+2026-06-15 21:05:45.745 [http-nio-8003-exec-4] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录： 
+2026-06-15 21:05:45.923 [http-nio-8003-exec-5] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录： 
+2026-06-15 21:05:46.144 [http-nio-8003-exec-7] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录： 
+2026-06-15 21:05:55.055 [http-nio-8003-exec-8] ERRORf.e.c.e.GraceExceptionHandler - 【自定义业务异常】异常状态码: 517; 异常信息: 提交的数据包含空值！
+2026-06-15 21:05:55.062 [http-nio-8003-exec-8] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [fyi.ect.common.exception.MyCustomException: 异常状态码: 517; 异常信息: 提交的数据包含空值！]
+2026-06-15 21:06:18.878 [http-nio-8003-exec-10] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录： 
+2026-06-15 21:14:41.612 [http-nio-8003-exec-1] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345
+2026-06-15 21:14:41.660 [http-nio-8003-exec-1] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Starting...
+2026-06-15 21:14:42.257 [http-nio-8003-exec-1] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Start completed.
+2026-06-15 21:14:47.015 [http-nio-8003-exec-2] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-06-15 21:15:14.882 [http-nio-8003-exec-6] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-06-15 21:15:50.495 [http-nio-8003-exec-2] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345
+2026-06-15 21:15:55.483 [http-nio-8003-exec-3] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-06-15 21:16:17.546 [http-nio-8003-exec-8] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-06-15 21:33:15.553 [http-nio-8003-exec-2] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-06-15 21:38:47.872 [SpringApplicationShutdownHook] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Shutdown initiated...
+2026-06-15 21:38:47.885 [SpringApplicationShutdownHook] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Shutdown completed.
+2026-06-15 21:38:53.372 [restartedMain] INFO f.ect.book.BookManagementApplication - Starting BookManagementApplication using Java 1.8.0_462 on rosaureum with PID 293265 (/home/ect/IdeaProjects/book-management/book-management-bootstrap/target/classes started by ect in /home/ect/IdeaProjects/book-management)
+2026-06-15 21:38:53.374 [restartedMain] INFO f.ect.book.BookManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-15 21:38:53.472 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-15 21:38:53.472 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-15 21:38:54.583 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-15 21:38:54.587 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-15 21:38:54.622 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+2026-06-15 21:38:55.748 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8003 (http)
+2026-06-15 21:38:55.764 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8003"]
+2026-06-15 21:38:55.765 [restartedMain] INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-15 21:38:55.766 [restartedMain] INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-06-15 21:38:55.850 [restartedMain] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-06-15 21:38:55.851 [restartedMain] INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2378 ms
+2026-06-15 21:38:57.638 [restartedMain] WARN o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-06-15 21:38:57.971 [restartedMain] INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-06-15 21:38:57.990 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8003"]
+2026-06-15 21:38:58.011 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8003 (http) with context path '/api'
+2026-06-15 21:38:58.026 [restartedMain] INFO f.ect.book.BookManagementApplication - Started BookManagementApplication in 5.529 seconds (JVM running for 6.212)
+2026-06-15 21:39:07.873 [http-nio-8003-exec-1] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-15 21:39:07.873 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-15 21:39:07.875 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-06-15 21:39:17.468 [http-nio-8003-exec-5] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-06-15 21:39:17.535 [http-nio-8003-exec-5] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Starting...
+2026-06-15 21:39:18.059 [http-nio-8003-exec-5] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Start completed.
+2026-06-15 21:41:11.047 [http-nio-8003-exec-4] ERRORf.e.c.e.GraceExceptionHandler - 【自定义业务异常】异常状态码: 1001; 异常信息: 用户不符合要求！
+2026-06-15 21:41:11.056 [http-nio-8003-exec-4] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [fyi.ect.common.exception.MyCustomException: 异常状态码: 1001; 异常信息: 用户不符合要求！]
+2026-06-15 21:41:17.080 [http-nio-8003-exec-5] ERRORf.e.c.e.GraceExceptionHandler - 【自定义业务异常】异常状态码: 1001; 异常信息: 用户不符合要求！
+2026-06-15 21:41:17.083 [http-nio-8003-exec-5] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [fyi.ect.common.exception.MyCustomException: 异常状态码: 1001; 异常信息: 用户不符合要求！]
+2026-06-15 21:42:24.062 [http-nio-8003-exec-10] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-06-15 21:42:37.308 [http-nio-8003-exec-8] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-06-15 21:57:29.298 [SpringApplicationShutdownHook] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Shutdown initiated...
+2026-06-15 21:57:29.310 [SpringApplicationShutdownHook] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Shutdown completed.

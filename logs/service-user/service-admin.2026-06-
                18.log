@@ -1,0 +1,307 @@
+2026-06-18 11:13:42.701 [http-nio-8003-exec-6] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-06-18 11:13:45.792 [http-nio-8003-exec-7] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-06-18 11:18:05.823 [http-nio-8003-exec-9] ERRORf.e.c.e.GraceExceptionHandler - 【自定义业务异常】异常状态码: 1001; 异常信息: 用户不符合要求！
+2026-06-18 11:18:05.826 [http-nio-8003-exec-9] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [fyi.ect.common.exception.MyCustomException: 异常状态码: 1001; 异常信息: 用户不符合要求！]
+2026-06-18 11:18:34.557 [http-nio-8003-exec-4] ERRORf.e.c.e.GraceExceptionHandler - 【自定义业务异常】异常状态码: 1001; 异常信息: 用户不符合要求！
+2026-06-18 11:18:34.559 [http-nio-8003-exec-4] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [fyi.ect.common.exception.MyCustomException: 异常状态码: 1001; 异常信息: 用户不符合要求！]
+2026-06-18 11:25:48.076 [http-nio-8003-exec-10] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Request method 'GET' not supported
+2026-06-18 11:25:48.077 [http-nio-8003-exec-10] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' not supported]
+2026-06-18 11:25:57.224 [http-nio-8003-exec-2] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Request method 'GET' not supported
+2026-06-18 11:25:57.225 [http-nio-8003-exec-2] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' not supported]
+2026-06-18 11:26:13.366 [http-nio-8003-exec-3] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Request method 'GET' not supported
+2026-06-18 11:26:13.368 [http-nio-8003-exec-3] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' not supported]
+2026-06-18 11:26:25.746 [SpringApplicationShutdownHook] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Shutdown initiated...
+2026-06-18 11:26:25.751 [SpringApplicationShutdownHook] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Shutdown completed.
+2026-06-18 11:26:35.285 [restartedMain] INFO f.ect.book.BookManagementApplication - Starting BookManagementApplication using Java 1.8.0_462 on rosaureum with PID 569416 (/home/ect/IdeaProjects/book-management/book-management-bootstrap/target/classes started by ect in /home/ect/IdeaProjects/book-management)
+2026-06-18 11:26:35.288 [restartedMain] INFO f.ect.book.BookManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-18 11:26:35.387 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-18 11:26:35.388 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-18 11:26:36.198 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-18 11:26:36.201 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-18 11:26:36.227 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 7 ms. Found 0 Redis repository interfaces.
+2026-06-18 11:26:37.046 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8003 (http)
+2026-06-18 11:26:37.057 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8003"]
+2026-06-18 11:26:37.058 [restartedMain] INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-18 11:26:37.058 [restartedMain] INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-06-18 11:26:37.122 [restartedMain] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-06-18 11:26:37.122 [restartedMain] INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1733 ms
+2026-06-18 11:26:38.290 [restartedMain] WARN o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-06-18 11:26:38.620 [restartedMain] INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-06-18 11:26:38.644 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8003"]
+2026-06-18 11:26:38.674 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8003 (http) with context path '/api'
+2026-06-18 11:26:38.695 [restartedMain] INFO f.ect.book.BookManagementApplication - Started BookManagementApplication in 4.057 seconds (JVM running for 4.568)
+2026-06-18 11:26:42.704 [http-nio-8003-exec-1] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-18 11:26:42.704 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-18 11:26:42.706 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-18 11:26:42.733 [http-nio-8003-exec-1] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Request method 'GET' not supported
+2026-06-18 11:26:42.814 [http-nio-8003-exec-1] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' not supported]
+2026-06-18 11:28:31.924 [restartedMain] INFO f.ect.book.BookManagementApplication - Starting BookManagementApplication using Java 1.8.0_462 on rosaureum with PID 570054 (/home/ect/IdeaProjects/book-management/book-management-bootstrap/target/classes started by ect in /home/ect/IdeaProjects/book-management)
+2026-06-18 11:28:31.926 [restartedMain] INFO f.ect.book.BookManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-18 11:28:32.012 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-18 11:28:32.013 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-18 11:28:32.704 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-18 11:28:32.708 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-18 11:28:32.731 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 8 ms. Found 0 Redis repository interfaces.
+2026-06-18 11:28:33.566 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8003 (http)
+2026-06-18 11:28:33.577 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8003"]
+2026-06-18 11:28:33.578 [restartedMain] INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-18 11:28:33.578 [restartedMain] INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-06-18 11:28:33.633 [restartedMain] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-06-18 11:28:33.634 [restartedMain] INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1620 ms
+2026-06-18 11:28:34.675 [restartedMain] WARN o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-06-18 11:28:34.883 [restartedMain] INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-06-18 11:28:34.897 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8003"]
+2026-06-18 11:28:34.911 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8003 (http) with context path '/api'
+2026-06-18 11:28:34.923 [restartedMain] INFO f.ect.book.BookManagementApplication - Started BookManagementApplication in 3.57 seconds (JVM running for 3.975)
+2026-06-18 11:28:47.496 [http-nio-8003-exec-1] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-18 11:28:47.496 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-18 11:28:47.497 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-18 11:28:57.670 [http-nio-8003-exec-3] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-06-18 11:28:57.714 [http-nio-8003-exec-3] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Starting...
+2026-06-18 11:28:58.199 [http-nio-8003-exec-3] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Start completed.
+2026-06-18 11:29:00.296 [http-nio-8003-exec-4] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-06-18 11:37:46.903 [http-nio-8003-exec-6] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Required request parameter 'id' for method parameter type int is not present
+2026-06-18 11:37:46.905 [http-nio-8003-exec-6] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'id' for method parameter type int is not present]
+2026-06-18 11:38:07.207 [http-nio-8003-exec-7] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Required request parameter 'id' for method parameter type int is not present
+2026-06-18 11:38:07.208 [http-nio-8003-exec-7] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'id' for method parameter type int is not present]
+2026-06-18 11:38:32.021 [http-nio-8003-exec-8] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Required request parameter 'id' for method parameter type int is not present
+2026-06-18 11:38:32.022 [http-nio-8003-exec-8] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'id' for method parameter type int is not present]
+2026-06-18 11:40:45.935 [http-nio-8003-exec-1] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Required request parameter 'id' for method parameter type int is not present
+2026-06-18 11:40:45.937 [http-nio-8003-exec-1] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'id' for method parameter type int is not present]
+2026-06-18 11:47:16.040 [SpringApplicationShutdownHook] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Shutdown initiated...
+2026-06-18 11:47:16.048 [SpringApplicationShutdownHook] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Shutdown completed.
+2026-06-18 11:47:20.809 [restartedMain] INFO f.ect.book.BookManagementApplication - Starting BookManagementApplication using Java 1.8.0_462 on rosaureum with PID 574894 (/home/ect/IdeaProjects/book-management/book-management-bootstrap/target/classes started by ect in /home/ect/IdeaProjects/book-management)
+2026-06-18 11:47:20.810 [restartedMain] INFO f.ect.book.BookManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-18 11:47:20.864 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-18 11:47:20.865 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-18 11:47:21.652 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-18 11:47:21.655 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-18 11:47:21.678 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 8 ms. Found 0 Redis repository interfaces.
+2026-06-18 11:47:22.390 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8003 (http)
+2026-06-18 11:47:22.488 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8003"]
+2026-06-18 11:47:22.489 [restartedMain] INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-18 11:47:22.489 [restartedMain] INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-06-18 11:47:22.544 [restartedMain] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-06-18 11:47:22.544 [restartedMain] INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1679 ms
+2026-06-18 11:47:23.576 [restartedMain] WARN o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-06-18 11:47:23.811 [restartedMain] INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-06-18 11:47:23.825 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8003"]
+2026-06-18 11:47:23.841 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8003 (http) with context path '/api'
+2026-06-18 11:47:23.854 [restartedMain] INFO f.ect.book.BookManagementApplication - Started BookManagementApplication in 3.552 seconds (JVM running for 3.976)
+2026-06-18 11:47:26.881 [http-nio-8003-exec-1] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-18 11:47:26.881 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-18 11:47:26.882 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-18 11:47:34.560 [http-nio-8003-exec-3] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-06-18 11:47:34.602 [http-nio-8003-exec-3] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Starting...
+2026-06-18 11:47:34.943 [http-nio-8003-exec-3] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Start completed.
+2026-06-18 11:48:06.595 [http-nio-8003-exec-4] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-06-18 11:55:16.193 [SpringApplicationShutdownHook] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Shutdown initiated...
+2026-06-18 11:55:16.200 [SpringApplicationShutdownHook] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Shutdown completed.
+2026-06-18 11:55:20.505 [restartedMain] INFO f.ect.book.BookManagementApplication - Starting BookManagementApplication using Java 1.8.0_462 on rosaureum with PID 576709 (/home/ect/IdeaProjects/book-management/book-management-bootstrap/target/classes started by ect in /home/ect/IdeaProjects/book-management)
+2026-06-18 11:55:20.507 [restartedMain] INFO f.ect.book.BookManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-18 11:55:20.564 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-18 11:55:20.565 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-18 11:55:21.367 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-18 11:55:21.370 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-18 11:55:21.393 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 8 ms. Found 0 Redis repository interfaces.
+2026-06-18 11:55:22.114 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8003 (http)
+2026-06-18 11:55:22.127 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8003"]
+2026-06-18 11:55:22.127 [restartedMain] INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-18 11:55:22.128 [restartedMain] INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-06-18 11:55:22.192 [restartedMain] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-06-18 11:55:22.193 [restartedMain] INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1628 ms
+2026-06-18 11:55:23.384 [restartedMain] WARN o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-06-18 11:55:23.609 [restartedMain] INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-06-18 11:55:23.622 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8003"]
+2026-06-18 11:55:23.636 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8003 (http) with context path '/api'
+2026-06-18 11:55:23.649 [restartedMain] INFO f.ect.book.BookManagementApplication - Started BookManagementApplication in 3.681 seconds (JVM running for 4.142)
+2026-06-18 11:55:28.766 [http-nio-8003-exec-1] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-18 11:55:28.767 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-18 11:55:28.769 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-06-18 11:55:35.063 [http-nio-8003-exec-3] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-06-18 11:55:35.107 [http-nio-8003-exec-3] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Starting...
+2026-06-18 11:55:35.436 [http-nio-8003-exec-3] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Start completed.
+2026-06-18 11:55:37.219 [http-nio-8003-exec-4] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-06-18 11:55:57.924 [http-nio-8003-exec-2] ERRORf.e.c.e.GraceExceptionHandler - 【自定义业务异常】异常状态码: 520; 异常信息: 给定的数据超出合理范围
+2026-06-18 11:55:57.932 [http-nio-8003-exec-2] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [fyi.ect.common.exception.MyCustomException: 异常状态码: 520; 异常信息: 给定的数据超出合理范围]
+2026-06-18 11:56:07.765 [http-nio-8003-exec-3] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Request method 'GET' not supported
+2026-06-18 11:56:07.767 [http-nio-8003-exec-3] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' not supported]
+2026-06-18 11:59:12.148 [http-nio-8003-exec-3] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Request method 'GET' not supported
+2026-06-18 11:59:12.150 [http-nio-8003-exec-3] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' not supported]
+2026-06-18 11:59:21.375 [http-nio-8003-exec-4] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】Request method 'GET' not supported
+2026-06-18 11:59:21.376 [http-nio-8003-exec-4] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' not supported]
+2026-06-18 12:00:34.060 [SpringApplicationShutdownHook] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Shutdown initiated...
+2026-06-18 12:00:34.069 [SpringApplicationShutdownHook] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Shutdown completed.
+2026-06-18 12:00:35.860 [restartedMain] INFO f.ect.book.BookManagementApplication - Starting BookManagementApplication using Java 1.8.0_462 on rosaureum with PID 578078 (/home/ect/IdeaProjects/book-management/book-management-bootstrap/target/classes started by ect in /home/ect/IdeaProjects/book-management)
+2026-06-18 12:00:35.861 [restartedMain] INFO f.ect.book.BookManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-18 12:00:35.915 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-18 12:00:35.915 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-18 12:00:36.655 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-18 12:00:36.658 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-18 12:00:36.681 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 8 ms. Found 0 Redis repository interfaces.
+2026-06-18 12:00:37.459 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8003 (http)
+2026-06-18 12:00:37.470 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8003"]
+2026-06-18 12:00:37.471 [restartedMain] INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-18 12:00:37.471 [restartedMain] INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-06-18 12:00:37.527 [restartedMain] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-06-18 12:00:37.527 [restartedMain] INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1612 ms
+2026-06-18 12:00:38.527 [restartedMain] WARN o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-06-18 12:00:38.776 [restartedMain] INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-06-18 12:00:38.793 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8003"]
+2026-06-18 12:00:38.815 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8003 (http) with context path '/api'
+2026-06-18 12:00:38.833 [restartedMain] INFO f.ect.book.BookManagementApplication - Started BookManagementApplication in 3.475 seconds (JVM running for 3.877)
+2026-06-18 12:01:00.511 [http-nio-8003-exec-1] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-18 12:01:00.512 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-18 12:01:00.514 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-06-18 12:01:05.275 [http-nio-8003-exec-2] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-06-18 12:01:05.321 [http-nio-8003-exec-2] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Starting...
+2026-06-18 12:01:05.677 [http-nio-8003-exec-2] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Start completed.
+2026-06-18 12:01:09.374 [http-nio-8003-exec-3] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-06-18 15:41:06.557 [restartedMain] INFO f.ect.book.BookManagementApplication - Starting BookManagementApplication using Java 1.8.0_462 on rosaureum with PID 8019 (/home/ect/IdeaProjects/book-management/book-management-bootstrap/target/classes started by ect in /home/ect/IdeaProjects/book-management)
+2026-06-18 15:41:06.558 [restartedMain] INFO f.ect.book.BookManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-18 15:41:06.623 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-18 15:41:06.623 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-18 15:41:07.409 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-18 15:41:07.412 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-18 15:41:07.437 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 7 ms. Found 0 Redis repository interfaces.
+2026-06-18 15:41:08.308 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8003 (http)
+2026-06-18 15:41:08.320 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8003"]
+2026-06-18 15:41:08.320 [restartedMain] INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-18 15:41:08.321 [restartedMain] INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-06-18 15:41:08.379 [restartedMain] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-06-18 15:41:08.379 [restartedMain] INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1756 ms
+2026-06-18 15:41:09.524 [restartedMain] WARN o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-06-18 15:41:09.761 [restartedMain] INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-06-18 15:41:09.775 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8003"]
+2026-06-18 15:41:09.793 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8003 (http) with context path '/api'
+2026-06-18 15:41:09.804 [restartedMain] INFO f.ect.book.BookManagementApplication - Started BookManagementApplication in 3.882 seconds (JVM running for 4.551)
+2026-06-18 17:08:41.857 [http-nio-8003-exec-1] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-18 17:08:41.857 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-18 17:08:41.858 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-18 17:08:49.072 [http-nio-8003-exec-2] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-06-18 17:08:49.112 [http-nio-8003-exec-2] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Starting...
+2026-06-18 17:08:49.541 [http-nio-8003-exec-2] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Start completed.
+2026-06-18 17:09:05.268 [http-nio-8003-exec-3] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】
+### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: FUNCTION book-management.DATE_DIFF does not exist
+### The error may exist in fyi/ect/book/mapper/RecordMapper.java (best guess)
+### The error may involve fyi.ect.book.mapper.RecordMapper.listDailyLoanRecordStatistics-Inline
+### The error occurred while setting parameters
+### SQL: select DATE_DIFF(CURDATE(), due_date), COUNT(*) from records where due_date >= DATE_SUB(CURDATE(), INTERVAL 14 DAY) group by due_date
+### Cause: java.sql.SQLSyntaxErrorException: FUNCTION book-management.DATE_DIFF does not exist
+; bad SQL grammar []; nested exception is java.sql.SQLSyntaxErrorException: FUNCTION book-management.DATE_DIFF does not exist
+2026-06-18 17:09:05.269 [http-nio-8003-exec-3] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.jdbc.BadSqlGrammarException: <EOL>### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: FUNCTION book-management.DATE_DIFF does not exist<EOL>### The error may exist in fyi/ect/book/mapper/RecordMapper.java (best guess)<EOL>### The error may involve fyi.ect.book.mapper.RecordMapper.listDailyLoanRecordStatistics-Inline<EOL>### The error occurred while setting parameters<EOL>### SQL: select DATE_DIFF(CURDATE(), due_date), COUNT(*) from records where due_date >= DATE_SUB(CURDATE(), INTERVAL 14 DAY) group by due_date<EOL>### Cause: java.sql.SQLSyntaxErrorException: FUNCTION book-management.DATE_DIFF does not exist<EOL>; bad SQL grammar []; nested exception is java.sql.SQLSyntaxErrorException: FUNCTION book-management.DATE_DIFF does not exist]
+2026-06-18 17:09:51.789 [http-nio-8003-exec-5] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】
+### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: FUNCTION book-management.DATE_DIFF does not exist
+### The error may exist in fyi/ect/book/mapper/RecordMapper.java (best guess)
+### The error may involve fyi.ect.book.mapper.RecordMapper.listDailyLoanRecordStatistics-Inline
+### The error occurred while setting parameters
+### SQL: select DATE_DIFF(CURDATE(), due_date), COUNT(*) from records where due_date >= DATE_SUB(CURDATE(), INTERVAL 14 DAY) group by due_date
+### Cause: java.sql.SQLSyntaxErrorException: FUNCTION book-management.DATE_DIFF does not exist
+; bad SQL grammar []; nested exception is java.sql.SQLSyntaxErrorException: FUNCTION book-management.DATE_DIFF does not exist
+2026-06-18 17:09:51.790 [http-nio-8003-exec-5] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.jdbc.BadSqlGrammarException: <EOL>### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: FUNCTION book-management.DATE_DIFF does not exist<EOL>### The error may exist in fyi/ect/book/mapper/RecordMapper.java (best guess)<EOL>### The error may involve fyi.ect.book.mapper.RecordMapper.listDailyLoanRecordStatistics-Inline<EOL>### The error occurred while setting parameters<EOL>### SQL: select DATE_DIFF(CURDATE(), due_date), COUNT(*) from records where due_date >= DATE_SUB(CURDATE(), INTERVAL 14 DAY) group by due_date<EOL>### Cause: java.sql.SQLSyntaxErrorException: FUNCTION book-management.DATE_DIFF does not exist<EOL>; bad SQL grammar []; nested exception is java.sql.SQLSyntaxErrorException: FUNCTION book-management.DATE_DIFF does not exist]
+2026-06-18 17:10:08.745 [http-nio-8003-exec-8] ERRORf.e.c.e.GraceExceptionHandler - 【全局默认异常】
+### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: FUNCTION book-management.DATE_DIFF does not exist
+### The error may exist in fyi/ect/book/mapper/RecordMapper.java (best guess)
+### The error may involve fyi.ect.book.mapper.RecordMapper.listDailyLoanRecordStatistics-Inline
+### The error occurred while setting parameters
+### SQL: select DATE_DIFF(CURDATE(), due_date), COUNT(*) from records where due_date >= DATE_SUB(CURDATE(), INTERVAL 14 DAY) group by due_date
+### Cause: java.sql.SQLSyntaxErrorException: FUNCTION book-management.DATE_DIFF does not exist
+; bad SQL grammar []; nested exception is java.sql.SQLSyntaxErrorException: FUNCTION book-management.DATE_DIFF does not exist
+2026-06-18 17:10:08.746 [http-nio-8003-exec-8] WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.jdbc.BadSqlGrammarException: <EOL>### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: FUNCTION book-management.DATE_DIFF does not exist<EOL>### The error may exist in fyi/ect/book/mapper/RecordMapper.java (best guess)<EOL>### The error may involve fyi.ect.book.mapper.RecordMapper.listDailyLoanRecordStatistics-Inline<EOL>### The error occurred while setting parameters<EOL>### SQL: select DATE_DIFF(CURDATE(), due_date), COUNT(*) from records where due_date >= DATE_SUB(CURDATE(), INTERVAL 14 DAY) group by due_date<EOL>### Cause: java.sql.SQLSyntaxErrorException: FUNCTION book-management.DATE_DIFF does not exist<EOL>; bad SQL grammar []; nested exception is java.sql.SQLSyntaxErrorException: FUNCTION book-management.DATE_DIFF does not exist]
+2026-06-18 17:10:51.097 [SpringApplicationShutdownHook] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Shutdown initiated...
+2026-06-18 17:10:51.104 [SpringApplicationShutdownHook] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Shutdown completed.
+2026-06-18 17:10:54.975 [restartedMain] INFO f.ect.book.BookManagementApplication - Starting BookManagementApplication using Java 1.8.0_462 on rosaureum with PID 22526 (/home/ect/IdeaProjects/book-management/book-management-bootstrap/target/classes started by ect in /home/ect/IdeaProjects/book-management)
+2026-06-18 17:10:54.977 [restartedMain] INFO f.ect.book.BookManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-18 17:10:55.043 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-18 17:10:55.044 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-18 17:10:55.813 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-18 17:10:55.816 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-18 17:10:55.837 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 7 ms. Found 0 Redis repository interfaces.
+2026-06-18 17:10:56.566 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8003 (http)
+2026-06-18 17:10:56.577 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8003"]
+2026-06-18 17:10:56.578 [restartedMain] INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-18 17:10:56.578 [restartedMain] INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-06-18 17:10:56.631 [restartedMain] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-06-18 17:10:56.632 [restartedMain] INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1588 ms
+2026-06-18 17:10:57.580 [restartedMain] WARN o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-06-18 17:10:57.783 [restartedMain] INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-06-18 17:10:57.798 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8003"]
+2026-06-18 17:10:57.813 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8003 (http) with context path '/api'
+2026-06-18 17:10:57.824 [restartedMain] INFO f.ect.book.BookManagementApplication - Started BookManagementApplication in 3.353 seconds (JVM running for 3.813)
+2026-06-18 17:11:02.767 [http-nio-8003-exec-1] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-18 17:11:02.767 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-18 17:11:02.768 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-18 17:11:13.253 [http-nio-8003-exec-3] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-06-18 17:11:13.297 [http-nio-8003-exec-3] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Starting...
+2026-06-18 17:11:13.615 [http-nio-8003-exec-3] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Start completed.
+2026-06-18 17:16:36.741 [SpringApplicationShutdownHook] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Shutdown initiated...
+2026-06-18 17:16:36.749 [SpringApplicationShutdownHook] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Shutdown completed.
+2026-06-18 17:16:40.241 [restartedMain] INFO f.ect.book.BookManagementApplication - Starting BookManagementApplication using Java 1.8.0_462 on rosaureum with PID 23926 (/home/ect/IdeaProjects/book-management/book-management-bootstrap/target/classes started by ect in /home/ect/IdeaProjects/book-management)
+2026-06-18 17:16:40.243 [restartedMain] INFO f.ect.book.BookManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-18 17:16:40.298 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-18 17:16:40.299 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-18 17:16:41.054 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-18 17:16:41.057 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-18 17:16:41.080 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 8 ms. Found 0 Redis repository interfaces.
+2026-06-18 17:16:41.876 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8003 (http)
+2026-06-18 17:16:41.886 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8003"]
+2026-06-18 17:16:41.887 [restartedMain] INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-18 17:16:41.887 [restartedMain] INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-06-18 17:16:41.942 [restartedMain] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-06-18 17:16:41.942 [restartedMain] INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1643 ms
+2026-06-18 17:16:42.983 [restartedMain] WARN o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-06-18 17:16:43.187 [restartedMain] INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-06-18 17:16:43.201 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8003"]
+2026-06-18 17:16:43.217 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8003 (http) with context path '/api'
+2026-06-18 17:16:43.229 [restartedMain] INFO f.ect.book.BookManagementApplication - Started BookManagementApplication in 3.52 seconds (JVM running for 3.987)
+2026-06-18 17:17:49.172 [restartedMain] INFO f.ect.book.BookManagementApplication - Starting BookManagementApplication using Java 1.8.0_462 on rosaureum with PID 24306 (/home/ect/IdeaProjects/book-management/book-management-bootstrap/target/classes started by ect in /home/ect/IdeaProjects/book-management)
+2026-06-18 17:17:49.174 [restartedMain] INFO f.ect.book.BookManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-18 17:17:49.230 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-18 17:17:49.230 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-18 17:17:49.967 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-18 17:17:49.970 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-18 17:17:49.992 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 7 ms. Found 0 Redis repository interfaces.
+2026-06-18 17:17:50.742 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8003 (http)
+2026-06-18 17:17:50.754 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8003"]
+2026-06-18 17:17:50.754 [restartedMain] INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-18 17:17:50.754 [restartedMain] INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-06-18 17:17:50.814 [restartedMain] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-06-18 17:17:50.814 [restartedMain] INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1583 ms
+2026-06-18 17:17:51.921 [restartedMain] WARN o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-06-18 17:17:52.198 [restartedMain] INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-06-18 17:17:52.212 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8003"]
+2026-06-18 17:17:52.227 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8003 (http) with context path '/api'
+2026-06-18 17:17:52.239 [restartedMain] INFO f.ect.book.BookManagementApplication - Started BookManagementApplication in 3.621 seconds (JVM running for 4.078)
+2026-06-18 17:17:56.660 [http-nio-8003-exec-1] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-18 17:17:56.660 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-18 17:17:56.661 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-18 17:18:01.172 [http-nio-8003-exec-4] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 123456
+2026-06-18 17:18:01.218 [http-nio-8003-exec-4] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Starting...
+2026-06-18 17:18:01.549 [http-nio-8003-exec-4] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Start completed.
+2026-06-18 17:18:03.115 [http-nio-8003-exec-5] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-06-18 17:22:43.935 [SpringApplicationShutdownHook] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Shutdown initiated...
+2026-06-18 17:22:43.942 [SpringApplicationShutdownHook] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Shutdown completed.
+2026-06-18 17:22:47.416 [restartedMain] INFO f.ect.book.BookManagementApplication - Starting BookManagementApplication using Java 1.8.0_462 on rosaureum with PID 25827 (/home/ect/IdeaProjects/book-management/book-management-bootstrap/target/classes started by ect in /home/ect/IdeaProjects/book-management)
+2026-06-18 17:22:47.418 [restartedMain] INFO f.ect.book.BookManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-18 17:22:47.475 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-18 17:22:47.475 [restartedMain] INFO o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-18 17:22:48.163 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-18 17:22:48.165 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-18 17:22:48.187 [restartedMain] INFO o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 7 ms. Found 0 Redis repository interfaces.
+2026-06-18 17:22:48.900 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8003 (http)
+2026-06-18 17:22:48.911 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8003"]
+2026-06-18 17:22:48.912 [restartedMain] INFO o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-18 17:22:48.912 [restartedMain] INFO o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-06-18 17:22:48.965 [restartedMain] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-06-18 17:22:48.965 [restartedMain] INFO o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1490 ms
+2026-06-18 17:22:50.128 [restartedMain] WARN o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-06-18 17:22:50.446 [restartedMain] INFO o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-06-18 17:22:50.469 [restartedMain] INFO o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8003"]
+2026-06-18 17:22:50.491 [restartedMain] INFO o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8003 (http) with context path '/api'
+2026-06-18 17:22:50.507 [restartedMain] INFO f.ect.book.BookManagementApplication - Started BookManagementApplication in 3.587 seconds (JVM running for 4.001)
+2026-06-18 17:23:01.004 [http-nio-8003-exec-1] INFO o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-18 17:23:01.005 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-18 17:23:01.006 [http-nio-8003-exec-1] INFO o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-18 17:23:12.016 [http-nio-8003-exec-4] INFO f.e.b.a.c.LoginServiceController - 用户尝试登录：ADMIN 12345678
+2026-06-18 17:23:12.056 [http-nio-8003-exec-4] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Starting...
+2026-06-18 17:23:12.370 [http-nio-8003-exec-4] INFO com.zaxxer.hikari.HikariDataSource - DateSourceHikariCP - Start completed.

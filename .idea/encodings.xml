@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/book-management-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/book-management-api/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/book-management-auth/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/book-management-auth/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/book-management-bookinfo/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/book-management-bookinfo/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/book-management-bootstrap/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/book-management-bootstrap/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/book-management-common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/book-management-common/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/book-management-fine/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/book-management-fine/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/book-management-loan/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/book-management-loan/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/book-management-model-user/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/book-management-model-user/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/book-management-user/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/book-management-user/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+  </component>
+</project>
